@@ -150,7 +150,9 @@ rather than a comparison against a different numerical algorithm.
 The interface is represented by the phase-field zero isosurface, $\phi=0$, and colored by the local surfactant concentration $\psi$ evaluated on it. 
   
 [![0910-psi.gif](./gif/0910-psi.gif)](./gif/0910-psi.gif)
+
 [![1127-restrict.gif](./gif/1127-restrict.gif)](./gif/1127-restrict.gif)
+
 #### Effect of surfactant on droplet impact and rebound
 
 [![comparison_general1030.gif](./gif/comparison_general1030.gif)](./gif/comparison_general1030.gif)
