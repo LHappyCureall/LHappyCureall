@@ -158,9 +158,8 @@ The interface is represented by the phase-field zero isosurface, $\phi=0$, and c
 [![comparison_general1030.gif](./gif/comparison_general1030.gif)](./gif/comparison_general1030.gif)
 [![0911-14-100.gif](./gif/0911-14-100.gif)](./gif/0911-14-100.gif)
 
+#### 3D phase separation with and without surfactant
 
+Three orthogonal slices show how the phase field $\phi$ evolves with surfactant (left) and without it (right). In the left panel, the interface is colored by the local surfactant concentration $\psi$.
 
-
-
-
-
+[![Three orthogonal slices through two simulations of phase separation, with surfactant on the left and without it on the right](./gif/1127-slices.gif)](./gif/1127-slices.gif)
